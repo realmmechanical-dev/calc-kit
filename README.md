@@ -1,5 +1,9 @@
 # calc-kit
 
+[![test](https://github.com/realmmechanical-dev/calc-kit/actions/workflows/test.yml/badge.svg)](https://github.com/realmmechanical-dev/calc-kit/actions/workflows/test.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
+
 Zero-dependency calculators for sheet-metal and welding work, written as plain ES modules. No build step, no framework, no network calls — drop them into a browser page, a Node script, or an edge function.
 
 Four calculators, each derived from a production table or a standard formula rather than a black box:
