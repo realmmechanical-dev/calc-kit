@@ -1,0 +1,31 @@
+{
+  "name": "calc-kit",
+  "version": "0.1.0",
+  "description": "Zero-dependency sheet-metal and welding calculators: laser cutting cost, press-brake tonnage, positioner torque, fiber laser power selection.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "sheet-metal",
+    "laser-cutting",
+    "press-brake",
+    "welding-positioner",
+    "manufacturing",
+    "cost-estimation",
+    "engineering-calculator"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
